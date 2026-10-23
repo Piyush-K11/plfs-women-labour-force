@@ -1,0 +1,5520 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<codeBook version="2.5" ID="DDI-IND-NSO-PLFS-Jan2025-Dec2025" xml-lang="en" xmlns="ddi:codebook:2_5" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="ddi:codebook:2_5 https://ddialliance.org/Specification/DDI-Codebook/2.5/XMLSchema/codebook.xsd">
+<docDscr>
+  <citation>
+    <titlStmt>
+      <IDNo>DDI-IND-NSO-PLFS-Jan2025-Dec2025</IDNo>
+      <titl>Periodic Labour Force Survey (PLFS),Calendar Year 2025 (Jan-Dec25)</titl>
+    </titlStmt>
+    <prodStmt>
+      <producer abbr="" affiliation="&#9;Ministry of Statistics and PI" role="">National Sample Survey Office</producer>
+      <prodDate date="">
+        <_value></_value>
+      </prodDate>
+      <software version="v5">NADA</software>
+    </prodStmt>
+    <verStmt>
+      <version></version>
+    </verStmt>
+  </citation>
+</docDscr>
+<stdyDscr>
+  <citation>
+    <titlStmt>
+      <titl>Periodic Labour Force Survey (PLFS),Calendar Year 2025 (Jan-Dec25)</titl>
+      <subTitl/>
+      <altTitl/>
+      <parTitl/>
+      <IDNo>DDI-IND-NSO-PLFS-Jan2025-Dec2025</IDNo>
+    </titlStmt>
+    <rspStmt>
+                
+                        
+              </rspStmt>
+    <prodStmt>
+      <copyright/>
+      <software version="beta" date="2026-08-20">MetadataEditor</software>
+      <prodDate/>
+      <prodPlac/>
+      <fundAg abbr="MoSPI" role="">MINISTRY OF STATISTICS &amp; PROGRAMME IMPLEMENTATION</fundAg>
+      <grantNo/>
+    </prodStmt>
+    <distStmt>
+      <depDate date=""/>
+      <distDate date=""/>
+    </distStmt>
+    <serStmt>
+      <serName/>
+      <serInfo><![CDATA[]]></serInfo>
+    </serStmt>
+    <verStmt>
+      <version date=""/>
+      <verResp/>
+      <notes><![CDATA[]]></notes>
+    </verStmt>
+    <biblCit format=""><![CDATA[]]></biblCit>
+    <notes><![CDATA[]]></notes>
+  </citation>
+  <studyAuthorization date="">
+    <authorizationStatement><![CDATA[]]></authorizationStatement>
+  </studyAuthorization>
+  <stdyInfo>
+    <studyBudget><![CDATA[]]></studyBudget>
+    <subject>
+      <keyword vocab="" vocabURI="">PLFS</keyword>
+      <keyword vocab="" vocabURI="">LFPR</keyword>
+      <keyword vocab="" vocabURI="">UR</keyword>
+      <keyword vocab="" vocabURI="">CWS</keyword>
+      <keyword vocab="" vocabURI="">Current Weekly Status</keyword>
+      <keyword vocab="" vocabURI="">Worker Population Ratio</keyword>
+      <keyword vocab="" vocabURI="">WPR</keyword>
+      <keyword vocab="" vocabURI="">Unemployment Rate</keyword>
+      <keyword vocab="" vocabURI="">Labour Force Participation Rate</keyword>
+      <keyword vocab="" vocabURI="">Periodic Labour Force Survey</keyword>
+    </subject>
+    <abstract><![CDATA[PLFS was launched in 2017 essentially to address the following two objectives 
+• to estimate the key employment and unemployment indicators (viz. Worker Population Ratio, Labour Force Participation Rate, Unemployment Rate) in the short time interval of three months for the urban areas only in the Current Weekly Status (CWS)
+ • to estimate employment and unemployment indicators in both usual status (ps+ss) and CWS in both rural and urban areas annually
+Usual Status (ps+ss) and Current Weekly Status (CWS) refer to frameworks for determining activity status of persons surveyed based on reference periods of last 365 days and last 7 days preceding the date of survey, respectively. 
+Considering the need for the generation of high-frequency labour force indicators with enhanced coverage, the sampling methodology of the Periodic Labour Force Survey (PLFS) has been revamped from January 2025. The revamped PLFS design is envisaged to address the following objectives          
+ • to estimate the key employment and unemployment indicators (viz. Labour Force Participation Rate, Worker   Population Ratio and Unemployment Rate) on a monthly basis for rural and urban areas in the Current Weekly Status (CWS1) at the all-India level
+ • to extend the coverage of the Quarterly results of PLFS to rural areas and thereby producing quarterly estimates covering both rural and urban areas of India in the Current Weekly Status (CWS)
+ • to estimate important employment and unemployment indicators in both Usual Status (ps+ss) and CWS for rural and urban areas annually  
+
+
+The key indicators released in the Annual Reports of PLFS 2025 include the following:
+•Labour Force Participation Rate (LFPR), Worker Population ratio (WPR) and Unemployment Rate
+•Distribution of workers by status in Employment
+•Distribution of workers by industry of work (National Industrial Classification – 2008)
+•Distribution of workers by occupation (National Classification of Occupation - 2015)
+•Employment in informal Sector and conditions of employment
+•Earnings from employment
+•Hours worked]]></abstract>
+    <sumDscr>
+      <nation abbr="">INDIA</nation>
+      <geogCover>The survey covers the whole of the Indian Union except the villages in Andaman and Nicobar Islands which remain extremely difficult to access throughout the year. For the annual estimates of the labour force parameters in PLFS, during January, 2025 to December, 2025, a total of 22,594 FSUs (12,441 villages and 10,153 urban blocks) were surveyed for canvassing the PLFS schedule (Schedule 10.4). The number of households surveyed was 2,70,472 (1,48,718 in rural areas and 1,21,754 in urban areas) and number of persons surveyed was 11,48,634 (6,56,160 in rural areas and 4,92,474 in urban areas).</geogCover>
+      <geogCoverNote/>
+      <geogUnit/>
+      <anlyUnit><![CDATA[The first stage unit (FSU) is the 2011 census village in the rural sector. In the case of Kerala, Panchayat Wards will be FSUs in rural sector. FSU in the urban sector in PLFS is the Urban Frame Survey (UFS) block.]]></anlyUnit>
+      <universe><![CDATA[]]></universe>
+      <dataKind>Sample survey data [ssd]</dataKind>
+    </sumDscr>
+    <qualityStatement>
+      <standardsCompliance>
+        <complianceDescription/>
+      </standardsCompliance>
+      <otherQualityStatement/>
+    </qualityStatement>
+    <notes><![CDATA[]]></notes>
+    <exPostEvaluation completionDate="" type="">
+      <evaluationProcess/>
+      <outcomes/>
+    </exPostEvaluation>
+  </stdyInfo>
+  <method>
+    <dataColl>
+      <timeMeth/>
+      <frequenc/>
+      <sampProc><![CDATA[A rotational panel sampling design has been used in the survey. The rotational scheme is of two-year duration to accommodate the changes in the frame in the intercensal period, in the sense that the sampling frames for both rural and urban areas will remain unchanged for every two-year duration. In this rotational panel scheme, each selected household has been visited four times in four consecutive months – one with first visit schedule and other three with the revisit schedule.  Annual estimates of the parameters were generated based on both usual status (ps+ss) and Current Weekly Status (CWS) approaches.
+The first visit schedules are canvassed in the selected households. The selected FSUs/households were revisited in the subsequent three months, as the panel will remain in the sample for four months. During the revisit, listing and selection of households were not done afresh. Only the households selected during the first visit were revisited for the canvassing revisit schedule. At the time of revisit, if any sample household is not found, same treated as a casualty and a substitute household is not surveyed. If any sample household is found to be split, then, among the split households available in the FSU/sub-block, the household where the head/senior most member of the erstwhile household available is covered.
+A stratified multi-stage design was adopted for PLFS. The first stage units (FSU) were the Urban Frame Survey (UFS) blocks in urban areas and 2011 Population Census villages (Panchayat wards for Kerala) in rural areas. The ultimate stage units (USU) were households. As in usual NSS rounds, in the case of large FSUs, one intermediate stage unit, called hamlet group/sub-block, was formed.
+The sampling frame for the urban sector is the list of Urban Frame Survey (UFS) blocks as per the latest UFS and for the rural sector, it is the list of villages as per Census 2011, updated by removing those villages that are urbanized and included in the latest UFS (till the time of sample selection). To ensure uniformity in the size of FSUs and for operational convenience, large villages/UFS blocks are notionally divided into smaller units of more or less equal size, known as sub-units depending on a pre-defined criteria of population in the village or number of households in the UFS block.
+]]></sampProc>
+      <sampleFrame>
+        <sampleFrameName/>
+        <custodian/>
+        <universe/>
+        <frameUnit isPrimary="">
+          <unitType numberOfUnits=""/>
+        </frameUnit>
+        <updateProcedure/>
+      </sampleFrame>
+      <deviat/>
+      <collMode>Face-to-face computer-assisted interviews [CAPI]</collMode>
+      <resInstru><![CDATA[]]></resInstru>
+      <instrumentDevelopment type=""/>
+      <collSitu><![CDATA[]]></collSitu>
+      <actMin><![CDATA[]]></actMin>
+      <ConOps><![CDATA[]]></ConOps>
+      <weight><![CDATA[]]></weight>
+      <cleanOps><![CDATA[]]></cleanOps>
+    </dataColl>
+    <notes><![CDATA[]]></notes>
+    <anlyInfo>
+      <respRate><![CDATA[]]></respRate>
+      <EstSmpErr><![CDATA[]]></EstSmpErr>
+      <dataAppr><![CDATA[]]></dataAppr>
+    </anlyInfo>
+    <stdyClas><![CDATA[]]></stdyClas>
+  </method>
+  <dataAccs>
+    <setAvail>
+      <accsPlac URI=""/>
+      <origArch/>
+      <avlStatus/>
+      <collSize/>
+      <complete/>
+      <fileQnty/>
+      <notes><![CDATA[]]></notes>
+    </setAvail>
+    <useStmt>
+      <restrctn/>
+      <citReq><![CDATA[]]></citReq>
+      <deposReq><![CDATA[]]></deposReq>
+      <conditions><![CDATA[]]></conditions>
+      <disclaimer><![CDATA[]]></disclaimer>
+    </useStmt>
+    <notes><![CDATA[]]></notes>
+  </dataAccs>
+  <notes><![CDATA[]]></notes>
+</stdyDscr>
+<fileDscr ID="F1">
+  <fileTxt>
+    <fileName>chhv12025</fileName>
+    <fileCont></fileCont>
+    <dimensns>
+      <caseQnty>270472</caseQnty>
+      <varQnty>48</varQnty>
+    </dimensns>
+    <dataChck></dataChck>
+    <dataMsng></dataMsng>
+    <verStmt>
+      <version></version>
+    </verStmt>
+  </fileTxt>
+  <notes></notes>
+</fileDscr>
+<fileDscr ID="F2">
+  <fileTxt>
+    <fileName>cperv12025</fileName>
+    <fileCont></fileCont>
+    <dimensns>
+      <caseQnty>1148634</caseQnty>
+      <varQnty>153</varQnty>
+    </dimensns>
+    <dataChck></dataChck>
+    <dataMsng></dataMsng>
+    <verStmt>
+      <version></version>
+    </verStmt>
+  </fileTxt>
+  <notes></notes>
+</fileDscr>
+<dataDscr>
+<var ID="V1" name="file_id" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>File Identification</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V2" name="sch" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="5"/>
+  <labl>Schdule</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V3" name="qtr" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="5"/>
+  <labl>Quarter</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V4" name="month" files="F1" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="7"/>
+  <labl>Month</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">1.0</sumStat>
+  <sumStat type="max">12.0</sumStat>
+  <sumStat type="mean">6.498713360347836</sumStat>
+  <sumStat type="stdev">3.452168628508924</sumStat>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+</var>
+<var ID="V5" name="visit" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Visit</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V6" name="sec" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="5"/>
+  <labl>Sector</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V7" name="st" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="4"/>
+  <labl>State/Ut Code</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V8" name="dc" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="4"/>
+  <labl>District Code</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V9" name="nss_reg" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>NSS-Region</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V10" name="bstrm" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Basic Stratum</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V11" name="strm" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="6"/>
+  <labl>Stratum</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V12" name="grp" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="5"/>
+  <labl>Group  group_chhv1</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V13" name="sstrm" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Sub-Stratum</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V14" name="sro" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="6"/>
+  <labl>Fod Sub-Region</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V15" name="mfsu" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>FSU</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V16" name="sss" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="5"/>
+  <labl>Second Stage Stratum No.</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V17" name="ssu" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="5"/>
+  <labl>Sample Household Number</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V18" name="smonth" files="F1" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="8"/>
+  <labl>Month of Survey</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">1.0</sumStat>
+  <sumStat type="max">12.0</sumStat>
+  <sumStat type="mean">6.498713360347836</sumStat>
+  <sumStat type="stdev">3.452168628508924</sumStat>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+</var>
+<var ID="V19" name="resp_code" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="11"/>
+  <labl>Response Code</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V20" name="svc" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="5"/>
+  <labl>Survey Code</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V21" name="rea_sub" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>Reason for Substitution of original household</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V22" name="hh_size" files="F1" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="9"/>
+  <labl>Household Size</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">1.0</sumStat>
+  <sumStat type="max">30.0</sumStat>
+  <sumStat type="mean">4.246776006388831</sumStat>
+  <sumStat type="stdev">1.9698627884136466</sumStat>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+  <catgry>
+    <catValu>13</catValu>
+  </catgry>
+  <catgry>
+    <catValu>14</catValu>
+  </catgry>
+  <catgry>
+    <catValu>15</catValu>
+  </catgry>
+  <catgry>
+    <catValu>16</catValu>
+  </catgry>
+  <catgry>
+    <catValu>17</catValu>
+  </catgry>
+  <catgry>
+    <catValu>18</catValu>
+  </catgry>
+  <catgry>
+    <catValu>19</catValu>
+  </catgry>
+  <catgry>
+    <catValu>20</catValu>
+  </catgry>
+  <catgry>
+    <catValu>21</catValu>
+  </catgry>
+  <catgry>
+    <catValu>22</catValu>
+  </catgry>
+  <catgry>
+    <catValu>23</catValu>
+  </catgry>
+  <catgry>
+    <catValu>24</catValu>
+  </catgry>
+  <catgry>
+    <catValu>25</catValu>
+  </catgry>
+  <catgry>
+    <catValu>26</catValu>
+  </catgry>
+  <catgry>
+    <catValu>27</catValu>
+  </catgry>
+  <catgry>
+    <catValu>29</catValu>
+  </catgry>
+  <catgry>
+    <catValu>30</catValu>
+  </catgry>
+</var>
+<var ID="V23" name="hhtype" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="8"/>
+  <labl>Household Type</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V24" name="relg" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="6"/>
+  <labl>Religion</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V25" name="sg" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="4"/>
+  <labl>Social Group</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V26" name="hce1" files="F1" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="12"/>
+  <labl>Household's usual consumer Expenditure in A Month for purposes out of Goods and Services(Rs.)</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">320500.0</sumStat>
+  <sumStat type="mean">11304.477657576384</sumStat>
+  <sumStat type="stdev">7731.068732687407</sumStat>
+</var>
+<var ID="V27" name="hce2" files="F1" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="12"/>
+  <labl>Imputed value of usual consumption in a month out of Home Grown stock (Rs.)</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">30000.0</sumStat>
+  <sumStat type="mean">803.0813688662782</sumStat>
+  <sumStat type="stdev">1382.4875331073176</sumStat>
+</var>
+<var ID="V28" name="hce3" files="F1" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="12"/>
+  <labl>Imputed value of usual consumption in a Month from wages in kind,free collection, gifts etc. (Rs.)</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">200000.0</sumStat>
+  <sumStat type="mean">496.2986926558017</sumStat>
+  <sumStat type="stdev">816.2690655976037</sumStat>
+</var>
+<var ID="V29" name="hce4" files="F1" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="12"/>
+  <labl>Household's Annual Expenditure on purchase of items like clothing, footwear etc.(Rs.)</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">350000.0</sumStat>
+  <sumStat type="mean">11921.644506640243</sumStat>
+  <sumStat type="stdev">9071.646844120913</sumStat>
+</var>
+<var ID="V30" name="hce5" files="F1" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="12"/>
+  <labl>Household's Annual Expenditure on purchase of durables like Bedstead, TV, fridge etc.(Rs.)</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">3650000.0</sumStat>
+  <sumStat type="mean">9424.33673725931</sumStat>
+  <sumStat type="stdev">26496.935141901125</sumStat>
+</var>
+<var ID="V31" name="hce_tot" files="F1" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="12"/>
+  <labl>Household'S Usual Consumer Expenditure In A Month (Rs.)</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">400.0</sumStat>
+  <sumStat type="max">332333.0</sumStat>
+  <sumStat type="mean">14382.706904966133</sumStat>
+  <sumStat type="stdev">9108.468965955582</sumStat>
+</var>
+<var ID="V32" name="lposs" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>land possessed as on the date of survey (code)</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V33" name="llease" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="8"/>
+  <labl>land leased-out as on the date of survey (code)</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V34" name="rent" files="F1" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="12"/>
+  <labl>rent received from land and rental received from building usually in a month: make entry in whole number of rupees</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">500000.0</sumStat>
+  <sumStat type="mean">637.7891611701026</sumStat>
+  <sumStat type="stdev">3903.4273275958426</sumStat>
+</var>
+<var ID="V35" name="interest" files="F1" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="12"/>
+  <labl>interest received from investment or savings usually in a month: make entry in whole number of rupees</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">350000.0</sumStat>
+  <sumStat type="mean">344.8003268360496</sumStat>
+  <sumStat type="stdev">1350.6693910124616</sumStat>
+</var>
+<var ID="V36" name="pension" files="F1" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="12"/>
+  <labl>pension received usually in a month: make entry in whole number of rupees</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">260000.0</sumStat>
+  <sumStat type="mean">2086.008148717797</sumStat>
+  <sumStat type="stdev">8215.171892296332</sumStat>
+</var>
+<var ID="V37" name="remit" files="F1" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="12"/>
+  <labl>remittances usually received in a month: make entry in whole number of rupees</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">150000.0</sumStat>
+  <sumStat type="mean">1705.2374293827088</sumStat>
+  <sumStat type="stdev">4572.543706401789</sumStat>
+</var>
+<var ID="V38" name="inc_tot" files="F1" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="12"/>
+  <labl>total of items 7.1 to 7.4: make entry in whole number of rupees</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">705000.0</sumStat>
+  <sumStat type="mean">4773.835066106658</sumStat>
+  <sumStat type="stdev">10716.333061220646</sumStat>
+</var>
+<var ID="V39" name="inf_srl" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>Informant Serial no.</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V40" name="sur_date" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="12"/>
+  <labl>Survey Date</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V41" name="sur_time" files="F1" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="10"/>
+  <labl>Total Time Taken To Canvass Sch. 10.4</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V42" name="nsc" files="F1" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="5"/>
+  <labl>Ns count (# of FSUs surveyed) for sector x stratum x group x substratum</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">10.0</sumStat>
+  <sumStat type="max">12.0</sumStat>
+  <sumStat type="mean">11.997093969061492</sumStat>
+  <sumStat type="stdev">0.0615218465885365</sumStat>
+  <catgry>
+    <catValu>10</catValu>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+    <catStat type="min"/>
+  </catgry>
+</var>
+<var ID="V43" name="mult" files="F1" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="12"/>
+  <labl>Multiplier</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">307.0</sumStat>
+  <sumStat type="max">10739563.0</sumStat>
+  <sumStat type="mean">111186.40029282143</sumStat>
+  <sumStat type="stdev">174416.4799210073</sumStat>
+</var>
+<var ID="V44" name="totalsd" files="F1" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="9"/>
+  <labl>Total Sub-Division</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">1.0</sumStat>
+  <sumStat type="max">10.0</sumStat>
+  <sumStat type="mean">1.0206638764825935</sumStat>
+  <sumStat type="stdev">0.18362228562015778</sumStat>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+</var>
+<var ID="V45" name="zst" files="F1" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="12"/>
+  <labl>Stratum size</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">14.0</sumStat>
+  <sumStat type="max">42999.0</sumStat>
+  <sumStat type="mean">1032.3937930728505</sumStat>
+  <sumStat type="stdev">946.7178123407286</sumStat>
+</var>
+<var ID="V46" name="caph" files="F1" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="6"/>
+  <labl>Number of listed households</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">1.0</sumStat>
+  <sumStat type="max">1085.0</sumStat>
+  <sumStat type="mean">45.15700331272738</sumStat>
+  <sumStat type="stdev">36.622743526372524</sumStat>
+</var>
+<var ID="V47" name="smallh" files="F1" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="8"/>
+  <labl>Number of selected households</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">1.0</sumStat>
+  <sumStat type="max">12.0</sumStat>
+  <sumStat type="mean">4.15296962347304</sumStat>
+  <sumStat type="stdev">1.5948540143981316</sumStat>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+</var>
+<var ID="V48" name="panel" files="F1" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="7"/>
+  <labl>Panel code</labl>
+  <sumStat type="vald">270472</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">5.0</sumStat>
+  <sumStat type="max">5.0</sumStat>
+  <sumStat type="mean">5.0</sumStat>
+  <sumStat type="stdev">0.0</sumStat>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="vald"/>
+  </catgry>
+</var>
+<var ID="V49" name="file_id" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>File Identification</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V50" name="sch" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="5"/>
+  <labl>Schdule</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V51" name="qtr" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="5"/>
+  <labl>Quarter</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V52" name="month" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Month</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V53" name="visit" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Visit</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V54" name="sec" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="5"/>
+  <labl>Sector</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V55" name="st" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="4"/>
+  <labl>State/Ut Code</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V56" name="dc" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="4"/>
+  <labl>District Code</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V57" name="nss_reg" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>NSS-Region</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V58" name="bstrm" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Basic Stratum</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V59" name="strm" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="6"/>
+  <labl>Stratum</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V60" name="grp" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="5"/>
+  <labl>Group</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V61" name="sstrm" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Sub-Stratum</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V62" name="sro" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="6"/>
+  <labl>Fod Sub-Region</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V63" name="mfsu" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>FSU</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V64" name="sss" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="5"/>
+  <labl>Second Stage Stratum No.</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V65" name="ssu" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="5"/>
+  <labl>Sample Household Number</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V66" name="srl" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="5"/>
+  <labl>Person Serial No.</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V67" name="rel" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="5"/>
+  <labl>Relationship To Head</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V68" name="sex" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="5"/>
+  <labl>Gender</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V69" name="age" files="F2" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="5"/>
+  <labl>Age</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">117.0</sumStat>
+  <sumStat type="mean">31.77948415248025</sumStat>
+  <sumStat type="stdev">19.866655965828656</sumStat>
+</var>
+<var ID="V70" name="marst" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Marital Status</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V71" name="gedu_lvl" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="10"/>
+  <labl>General Educaion Level</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V72" name="tedu_lvl" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="10"/>
+  <labl>Technical Educaion Level</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V73" name="grade" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>class/grade successfully completed</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V74" name="yrsbef1" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="9"/>
+  <labl>year(s) of education completed prior to class I</labl>
+  <sumStat type="vald">882348</sumStat>
+  <sumStat type="invd">266286</sumStat>
+  <sumStat type="min">1.0</sumStat>
+  <sumStat type="max">9.0</sumStat>
+  <sumStat type="mean">5.261596331606124</sumStat>
+  <sumStat type="stdev">3.5717128254094805</sumStat>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+    <catStat type="max"/>
+  </catgry>
+</var>
+<var ID="V75" name="yrsaft" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="8"/>
+  <labl>year(s) of education completed after the class/grade recorded in column 10</labl>
+  <sumStat type="vald">882348</sumStat>
+  <sumStat type="invd">266286</sumStat>
+  <sumStat type="min">1.0</sumStat>
+  <sumStat type="max">99.0</sumStat>
+  <sumStat type="mean">81.8971992909827</sumStat>
+  <sumStat type="stdev">36.57681047447106</sumStat>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+  <catgry>
+    <catValu>13</catValu>
+  </catgry>
+  <catgry>
+    <catValu>14</catValu>
+  </catgry>
+  <catgry>
+    <catValu>15</catValu>
+  </catgry>
+  <catgry>
+    <catValu>16</catValu>
+  </catgry>
+  <catgry>
+    <catValu>17</catValu>
+  </catgry>
+  <catgry>
+    <catValu>18</catValu>
+  </catgry>
+  <catgry>
+    <catValu>99</catValu>
+  </catgry>
+</var>
+<var ID="V76" name="iflastyr" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="10"/>
+  <labl>whether the last completed year of education recorded in column 12 was the last year of education attended</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V77" name="mnths" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="7"/>
+  <labl>No. of months attended in the last year of Education</labl>
+  <sumStat type="vald">16815</sumStat>
+  <sumStat type="invd">1131819</sumStat>
+  <sumStat type="min">1.0</sumStat>
+  <sumStat type="max">4.0</sumStat>
+  <sumStat type="mean">2.9722866488254533</sumStat>
+  <sumStat type="stdev">1.0956157310132113</sumStat>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="max"/>
+  </catgry>
+</var>
+<var ID="V78" name="curr_att" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="10"/>
+  <labl>Status of Current Attendance in Educational Institution</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V79" name="secondary" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="11"/>
+  <labl>whether attended secondary education</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V80" name="voc" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="5"/>
+  <labl>Whether received any Vocational/Technical Training</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V81" name="trg" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="5"/>
+  <labl>whether received or receiving any training or course for entrance in higher education or for employment exams by an institute / training center</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V82" name="trg_com" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>when the training / course mentioned in col 17 or col 18 was completed</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V83" name="voc_compl" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="11"/>
+  <labl>Whether Training completed during last 365 Days</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V84" name="voc_fld" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>Field Of Training</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V85" name="voc_dur" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>Duration Of Training</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V86" name="voc_typ" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>Type Of Training</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V87" name="voc_fund" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="10"/>
+  <labl>Source Of Funding The Training</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V88" name="voc_cert" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="10"/>
+  <labl>Nature of the certifying body from which vocational / technical training received</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V89" name="pas" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="5"/>
+  <labl>Status Code</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V90" name="ind_pas" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>Industry Code (NIC)</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V91" name="ocu_pas" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>Occupation Code (NCO)</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V92" name="has_sas" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>Whether Engaged In Any Work In Subsidiary Capacity</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V93" name="loc_pas" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>(Principal)location Of Workplace Code</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V94" name="etyp_pas" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="10"/>
+  <labl>(Principal) Enterprise Type Code</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V95" name="wrkr_pas" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="10"/>
+  <labl>(Principal) No. Of Workers In The Enterprise</labl>
+  <sumStat type="vald">460857</sumStat>
+  <sumStat type="invd">687777</sumStat>
+  <sumStat type="min">1.0</sumStat>
+  <sumStat type="max">9.0</sumStat>
+  <sumStat type="mean">1.5949611267703432</sumStat>
+  <sumStat type="stdev">1.2604334123855656</sumStat>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+    <catStat type="mean"/>
+  </catgry>
+</var>
+<var ID="V96" name="job_pas" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>(Principal)  Type Of Job Contract</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V97" name="leave_pas" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="11"/>
+  <labl>(Principal) Eligble Of Paid Leave</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V98" name="ssec_pas" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="10"/>
+  <labl>(Principal) Social Security Benefits</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V99" name="ecoprd_pas" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="12"/>
+  <labl>(Principal) Usage of product of the economic activity</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V100" name="sas" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="5"/>
+  <labl>Status Code</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V101" name="ind_sas" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>Industry Code (NIC)</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V102" name="ocu_sas" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>Occupation Code (NCO)</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V103" name="loc_sas" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>(Subsidiary) location Of Workplace Code</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V104" name="etyp_sas" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="10"/>
+  <labl>(Subsidiary)  Enterprise Type Code</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V105" name="wrkr_sas" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="10"/>
+  <labl>(Subsidiary)  No. Of Workers In The Enterprise</labl>
+  <sumStat type="vald">116553</sumStat>
+  <sumStat type="invd">1032081</sumStat>
+  <sumStat type="min">1.0</sumStat>
+  <sumStat type="max">9.0</sumStat>
+  <sumStat type="mean">1.3394164028381939</sumStat>
+  <sumStat type="stdev">0.9441863210760041</sumStat>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+    <catStat type="mean"/>
+  </catgry>
+</var>
+<var ID="V106" name="job_sas" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>(Subsidiary)   Type Of Job Contract</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V107" name="leave_sas" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="11"/>
+  <labl>(Subsidiary)  Eligble Of Paid Leave</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V108" name="ssec_sas" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="10"/>
+  <labl>(Subsidiary)  Social Security Benefits</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V109" name="ecoprd_sas" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="12"/>
+  <labl>(Subsidiary) Usage of product of the economic activity</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V110" name="wrk_365" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>Ever Worked Prior to last 365 days</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V111" name="dur_pas" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>Duration of engagement in the economic activity in usual Principal Activity Status</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V112" name="dur_sas" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>Duration of engagement in the economic activity in Subsidiary Activity Status</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V113" name="eff_pas" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>Efforts undertaken to search work</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V114" name="dur_unp" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>Duration of spell of Unemployment</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V115" name="evr_wrk" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>Whether Ever Worked</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V116" name="rea_nw" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="8"/>
+  <labl> Reason for not working in last 365 days</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V117" name="rea" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="5"/>
+  <labl>Main reason for being in Principal activity status (91 to 97)</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V118" name="das17" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Status Code for activity 1</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V119" name="ind17" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Industry Code (NIC) for activity 1</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V120" name="hr17" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="6"/>
+  <labl>hours actuallly worked for activity 1 on 7 th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">20.0</sumStat>
+  <sumStat type="mean">2.6969852886123866</sumStat>
+  <sumStat type="stdev">3.6442280897007855</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+  <catgry>
+    <catValu>13</catValu>
+  </catgry>
+  <catgry>
+    <catValu>14</catValu>
+  </catgry>
+  <catgry>
+    <catValu>15</catValu>
+  </catgry>
+  <catgry>
+    <catValu>16</catValu>
+  </catgry>
+  <catgry>
+    <catValu>20</catValu>
+  </catgry>
+</var>
+<var ID="V121" name="ern17" files="F2" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="7"/>
+  <labl>wage earning for activity 1 on 7 th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">3000.0</sumStat>
+  <sumStat type="mean">24.763910871522175</sumStat>
+  <sumStat type="stdev">111.53699436342119</sumStat>
+</var>
+<var ID="V122" name="das27" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Status Code for activity 2</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V123" name="ind27" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Industry Code (NIC) for activity 2</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V124" name="hr27" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="6"/>
+  <labl>hours actuallly worked for activity 2 on 7 th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">12.0</sumStat>
+  <sumStat type="mean">0.0395147627529744</sumStat>
+  <sumStat type="stdev">0.37551270960721755</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+</var>
+<var ID="V125" name="ern27" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="7"/>
+  <labl>wage earning for activity 2 on 7 th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">1000.0</sumStat>
+  <sumStat type="mean">0.20050338053722944</sumStat>
+  <sumStat type="stdev">8.915334595441243</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>55</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>60</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>100</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>110</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>120</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>130</catValu>
+  </catgry>
+  <catgry>
+    <catValu>140</catValu>
+  </catgry>
+  <catgry>
+    <catValu>150</catValu>
+  </catgry>
+  <catgry>
+    <catValu>160</catValu>
+  </catgry>
+  <catgry>
+    <catValu>170</catValu>
+  </catgry>
+  <catgry>
+    <catValu>175</catValu>
+  </catgry>
+  <catgry>
+    <catValu>190</catValu>
+  </catgry>
+  <catgry>
+    <catValu>200</catValu>
+  </catgry>
+  <catgry>
+    <catValu>205</catValu>
+  </catgry>
+  <catgry>
+    <catValu>208</catValu>
+  </catgry>
+  <catgry>
+    <catValu>210</catValu>
+  </catgry>
+  <catgry>
+    <catValu>212</catValu>
+  </catgry>
+  <catgry>
+    <catValu>214</catValu>
+  </catgry>
+  <catgry>
+    <catValu>217</catValu>
+  </catgry>
+  <catgry>
+    <catValu>220</catValu>
+  </catgry>
+  <catgry>
+    <catValu>225</catValu>
+  </catgry>
+  <catgry>
+    <catValu>228</catValu>
+  </catgry>
+  <catgry>
+    <catValu>230</catValu>
+  </catgry>
+  <catgry>
+    <catValu>235</catValu>
+  </catgry>
+  <catgry>
+    <catValu>240</catValu>
+  </catgry>
+  <catgry>
+    <catValu>250</catValu>
+  </catgry>
+  <catgry>
+    <catValu>254</catValu>
+  </catgry>
+  <catgry>
+    <catValu>260</catValu>
+  </catgry>
+  <catgry>
+    <catValu>261</catValu>
+  </catgry>
+  <catgry>
+    <catValu>265</catValu>
+  </catgry>
+  <catgry>
+    <catValu>266</catValu>
+  </catgry>
+  <catgry>
+    <catValu>270</catValu>
+  </catgry>
+  <catgry>
+    <catValu>280</catValu>
+  </catgry>
+  <catgry>
+    <catValu>290</catValu>
+  </catgry>
+  <catgry>
+    <catValu>294</catValu>
+  </catgry>
+  <catgry>
+    <catValu>295</catValu>
+  </catgry>
+  <catgry>
+    <catValu>300</catValu>
+  </catgry>
+  <catgry>
+    <catValu>309</catValu>
+  </catgry>
+  <catgry>
+    <catValu>320</catValu>
+  </catgry>
+  <catgry>
+    <catValu>322</catValu>
+  </catgry>
+  <catgry>
+    <catValu>330</catValu>
+  </catgry>
+  <catgry>
+    <catValu>340</catValu>
+  </catgry>
+  <catgry>
+    <catValu>350</catValu>
+  </catgry>
+  <catgry>
+    <catValu>369</catValu>
+  </catgry>
+  <catgry>
+    <catValu>370</catValu>
+  </catgry>
+  <catgry>
+    <catValu>380</catValu>
+  </catgry>
+  <catgry>
+    <catValu>400</catValu>
+  </catgry>
+  <catgry>
+    <catValu>450</catValu>
+  </catgry>
+  <catgry>
+    <catValu>500</catValu>
+  </catgry>
+  <catgry>
+    <catValu>525</catValu>
+  </catgry>
+  <catgry>
+    <catValu>530</catValu>
+  </catgry>
+  <catgry>
+    <catValu>550</catValu>
+  </catgry>
+  <catgry>
+    <catValu>600</catValu>
+  </catgry>
+  <catgry>
+    <catValu>650</catValu>
+  </catgry>
+  <catgry>
+    <catValu>700</catValu>
+  </catgry>
+  <catgry>
+    <catValu>750</catValu>
+  </catgry>
+  <catgry>
+    <catValu>800</catValu>
+  </catgry>
+  <catgry>
+    <catValu>850</catValu>
+  </catgry>
+  <catgry>
+    <catValu>1000</catValu>
+  </catgry>
+</var>
+<var ID="V126" name="hr7" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="5"/>
+  <labl>total hours actually worked on 7th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">20.0</sumStat>
+  <sumStat type="mean">2.5857932117628417</sumStat>
+  <sumStat type="stdev">3.6431464587015703</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+  <catgry>
+    <catValu>13</catValu>
+  </catgry>
+  <catgry>
+    <catValu>14</catValu>
+  </catgry>
+  <catgry>
+    <catValu>15</catValu>
+  </catgry>
+  <catgry>
+    <catValu>16</catValu>
+  </catgry>
+  <catgry>
+    <catValu>18</catValu>
+  </catgry>
+  <catgry>
+    <catValu>20</catValu>
+  </catgry>
+</var>
+<var ID="V127" name="ahr7" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="6"/>
+  <labl>hours available for aditional worked on 7th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">8.0</sumStat>
+  <sumStat type="mean">0.027210582309073212</sumStat>
+  <sumStat type="stdev">0.2761265641869411</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+</var>
+<var ID="V128" name="das16" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Status Code for activity 1</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V129" name="ind16" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Industry Code (NIC) for activity 1</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V130" name="hr16" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="6"/>
+  <labl>hours actuallly worked for activity 1 on 6 th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">20.0</sumStat>
+  <sumStat type="mean">2.6809906375747192</sumStat>
+  <sumStat type="stdev">3.6453552974582335</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+  <catgry>
+    <catValu>13</catValu>
+  </catgry>
+  <catgry>
+    <catValu>14</catValu>
+  </catgry>
+  <catgry>
+    <catValu>15</catValu>
+  </catgry>
+  <catgry>
+    <catValu>16</catValu>
+  </catgry>
+  <catgry>
+    <catValu>20</catValu>
+  </catgry>
+</var>
+<var ID="V131" name="ern16" files="F2" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="7"/>
+  <labl>wage earning for activity 1 on 7 th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">3000.0</sumStat>
+  <sumStat type="mean">23.955545456603236</sumStat>
+  <sumStat type="stdev">109.64104155811216</sumStat>
+</var>
+<var ID="V132" name="das26" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Status Code for activity 2</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V133" name="ind26" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Industry Code (NIC) for activity 2</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V134" name="hr26" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="6"/>
+  <labl>hours actuallly worked for activity 2 on 6 th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">12.0</sumStat>
+  <sumStat type="mean">0.04126989101837487</sumStat>
+  <sumStat type="stdev">0.38712373850658527</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+</var>
+<var ID="V135" name="ern26" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="7"/>
+  <labl>wage earning for activity 2 on 6 th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">1000.0</sumStat>
+  <sumStat type="mean">0.20642955023097</sumStat>
+  <sumStat type="stdev">9.064329065289252</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>60</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>70</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>100</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>110</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>120</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>130</catValu>
+  </catgry>
+  <catgry>
+    <catValu>150</catValu>
+  </catgry>
+  <catgry>
+    <catValu>160</catValu>
+  </catgry>
+  <catgry>
+    <catValu>170</catValu>
+  </catgry>
+  <catgry>
+    <catValu>175</catValu>
+  </catgry>
+  <catgry>
+    <catValu>190</catValu>
+  </catgry>
+  <catgry>
+    <catValu>200</catValu>
+  </catgry>
+  <catgry>
+    <catValu>205</catValu>
+  </catgry>
+  <catgry>
+    <catValu>208</catValu>
+  </catgry>
+  <catgry>
+    <catValu>210</catValu>
+  </catgry>
+  <catgry>
+    <catValu>212</catValu>
+  </catgry>
+  <catgry>
+    <catValu>214</catValu>
+  </catgry>
+  <catgry>
+    <catValu>217</catValu>
+  </catgry>
+  <catgry>
+    <catValu>220</catValu>
+  </catgry>
+  <catgry>
+    <catValu>228</catValu>
+  </catgry>
+  <catgry>
+    <catValu>230</catValu>
+  </catgry>
+  <catgry>
+    <catValu>235</catValu>
+  </catgry>
+  <catgry>
+    <catValu>240</catValu>
+  </catgry>
+  <catgry>
+    <catValu>250</catValu>
+  </catgry>
+  <catgry>
+    <catValu>254</catValu>
+  </catgry>
+  <catgry>
+    <catValu>260</catValu>
+  </catgry>
+  <catgry>
+    <catValu>261</catValu>
+  </catgry>
+  <catgry>
+    <catValu>265</catValu>
+  </catgry>
+  <catgry>
+    <catValu>266</catValu>
+  </catgry>
+  <catgry>
+    <catValu>270</catValu>
+  </catgry>
+  <catgry>
+    <catValu>275</catValu>
+  </catgry>
+  <catgry>
+    <catValu>280</catValu>
+  </catgry>
+  <catgry>
+    <catValu>290</catValu>
+  </catgry>
+  <catgry>
+    <catValu>294</catValu>
+  </catgry>
+  <catgry>
+    <catValu>295</catValu>
+  </catgry>
+  <catgry>
+    <catValu>300</catValu>
+  </catgry>
+  <catgry>
+    <catValu>305</catValu>
+  </catgry>
+  <catgry>
+    <catValu>309</catValu>
+  </catgry>
+  <catgry>
+    <catValu>320</catValu>
+  </catgry>
+  <catgry>
+    <catValu>322</catValu>
+  </catgry>
+  <catgry>
+    <catValu>330</catValu>
+  </catgry>
+  <catgry>
+    <catValu>340</catValu>
+  </catgry>
+  <catgry>
+    <catValu>350</catValu>
+  </catgry>
+  <catgry>
+    <catValu>369</catValu>
+  </catgry>
+  <catgry>
+    <catValu>370</catValu>
+  </catgry>
+  <catgry>
+    <catValu>380</catValu>
+  </catgry>
+  <catgry>
+    <catValu>400</catValu>
+  </catgry>
+  <catgry>
+    <catValu>450</catValu>
+  </catgry>
+  <catgry>
+    <catValu>500</catValu>
+  </catgry>
+  <catgry>
+    <catValu>525</catValu>
+  </catgry>
+  <catgry>
+    <catValu>530</catValu>
+  </catgry>
+  <catgry>
+    <catValu>550</catValu>
+  </catgry>
+  <catgry>
+    <catValu>600</catValu>
+  </catgry>
+  <catgry>
+    <catValu>650</catValu>
+  </catgry>
+  <catgry>
+    <catValu>700</catValu>
+  </catgry>
+  <catgry>
+    <catValu>750</catValu>
+  </catgry>
+  <catgry>
+    <catValu>800</catValu>
+  </catgry>
+  <catgry>
+    <catValu>850</catValu>
+  </catgry>
+  <catgry>
+    <catValu>900</catValu>
+  </catgry>
+  <catgry>
+    <catValu>1000</catValu>
+  </catgry>
+</var>
+<var ID="V136" name="hr6" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="5"/>
+  <labl>total hours actually worked on 6th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">20.0</sumStat>
+  <sumStat type="mean">2.5445433445292407</sumStat>
+  <sumStat type="stdev">3.6362815097532946</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+  <catgry>
+    <catValu>13</catValu>
+  </catgry>
+  <catgry>
+    <catValu>14</catValu>
+  </catgry>
+  <catgry>
+    <catValu>15</catValu>
+  </catgry>
+  <catgry>
+    <catValu>16</catValu>
+  </catgry>
+  <catgry>
+    <catValu>18</catValu>
+  </catgry>
+  <catgry>
+    <catValu>20</catValu>
+  </catgry>
+</var>
+<var ID="V137" name="ahr6" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="6"/>
+  <labl>hours available for aditional worked on 6th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">8.0</sumStat>
+  <sumStat type="mean">0.027430843941586267</sumStat>
+  <sumStat type="stdev">0.2780293674182364</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+</var>
+<var ID="V138" name="das15" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Status Code for activity 1</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V139" name="ind15" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Industry Code (NIC) for activity 1</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V140" name="hr15" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="6"/>
+  <labl>hours actuallly worked for activity 1 on5 th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">20.0</sumStat>
+  <sumStat type="mean">2.632989272474957</sumStat>
+  <sumStat type="stdev">3.6232682419566533</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+  <catgry>
+    <catValu>13</catValu>
+  </catgry>
+  <catgry>
+    <catValu>14</catValu>
+  </catgry>
+  <catgry>
+    <catValu>15</catValu>
+  </catgry>
+  <catgry>
+    <catValu>16</catValu>
+  </catgry>
+  <catgry>
+    <catValu>20</catValu>
+  </catgry>
+</var>
+<var ID="V141" name="ern15" files="F2" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="7"/>
+  <labl>wage earning for activity 1 on 5 th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">3000.0</sumStat>
+  <sumStat type="mean">21.84756066771487</sumStat>
+  <sumStat type="stdev">104.8997472808384</sumStat>
+</var>
+<var ID="V142" name="das25" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Status Code for activity 2</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V143" name="ind25" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Industry Code (NIC) for activity 2</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V144" name="hr25" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="6"/>
+  <labl>hours actuallly worked for activity 2 on 5 th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">10.0</sumStat>
+  <sumStat type="mean">0.04009632311075591</sumStat>
+  <sumStat type="stdev">0.3858574312589091</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+</var>
+<var ID="V145" name="ern25" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="7"/>
+  <labl>wage earning for activity 2 on 5 th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">1000.0</sumStat>
+  <sumStat type="mean">0.21281017277914463</sumStat>
+  <sumStat type="stdev">9.317672739669552</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>60</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>70</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>100</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>120</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>130</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>140</catValu>
+  </catgry>
+  <catgry>
+    <catValu>150</catValu>
+  </catgry>
+  <catgry>
+    <catValu>160</catValu>
+  </catgry>
+  <catgry>
+    <catValu>170</catValu>
+  </catgry>
+  <catgry>
+    <catValu>175</catValu>
+  </catgry>
+  <catgry>
+    <catValu>180</catValu>
+  </catgry>
+  <catgry>
+    <catValu>190</catValu>
+  </catgry>
+  <catgry>
+    <catValu>200</catValu>
+  </catgry>
+  <catgry>
+    <catValu>208</catValu>
+  </catgry>
+  <catgry>
+    <catValu>210</catValu>
+  </catgry>
+  <catgry>
+    <catValu>212</catValu>
+  </catgry>
+  <catgry>
+    <catValu>214</catValu>
+  </catgry>
+  <catgry>
+    <catValu>217</catValu>
+  </catgry>
+  <catgry>
+    <catValu>220</catValu>
+  </catgry>
+  <catgry>
+    <catValu>221</catValu>
+  </catgry>
+  <catgry>
+    <catValu>228</catValu>
+  </catgry>
+  <catgry>
+    <catValu>230</catValu>
+  </catgry>
+  <catgry>
+    <catValu>240</catValu>
+  </catgry>
+  <catgry>
+    <catValu>250</catValu>
+  </catgry>
+  <catgry>
+    <catValu>254</catValu>
+  </catgry>
+  <catgry>
+    <catValu>260</catValu>
+  </catgry>
+  <catgry>
+    <catValu>261</catValu>
+  </catgry>
+  <catgry>
+    <catValu>265</catValu>
+  </catgry>
+  <catgry>
+    <catValu>266</catValu>
+  </catgry>
+  <catgry>
+    <catValu>275</catValu>
+  </catgry>
+  <catgry>
+    <catValu>280</catValu>
+  </catgry>
+  <catgry>
+    <catValu>290</catValu>
+  </catgry>
+  <catgry>
+    <catValu>294</catValu>
+  </catgry>
+  <catgry>
+    <catValu>295</catValu>
+  </catgry>
+  <catgry>
+    <catValu>300</catValu>
+  </catgry>
+  <catgry>
+    <catValu>309</catValu>
+  </catgry>
+  <catgry>
+    <catValu>315</catValu>
+  </catgry>
+  <catgry>
+    <catValu>320</catValu>
+  </catgry>
+  <catgry>
+    <catValu>322</catValu>
+  </catgry>
+  <catgry>
+    <catValu>340</catValu>
+  </catgry>
+  <catgry>
+    <catValu>350</catValu>
+  </catgry>
+  <catgry>
+    <catValu>369</catValu>
+  </catgry>
+  <catgry>
+    <catValu>370</catValu>
+  </catgry>
+  <catgry>
+    <catValu>380</catValu>
+  </catgry>
+  <catgry>
+    <catValu>400</catValu>
+  </catgry>
+  <catgry>
+    <catValu>450</catValu>
+  </catgry>
+  <catgry>
+    <catValu>500</catValu>
+  </catgry>
+  <catgry>
+    <catValu>530</catValu>
+  </catgry>
+  <catgry>
+    <catValu>550</catValu>
+  </catgry>
+  <catgry>
+    <catValu>600</catValu>
+  </catgry>
+  <catgry>
+    <catValu>650</catValu>
+  </catgry>
+  <catgry>
+    <catValu>700</catValu>
+  </catgry>
+  <catgry>
+    <catValu>750</catValu>
+  </catgry>
+  <catgry>
+    <catValu>800</catValu>
+  </catgry>
+  <catgry>
+    <catValu>1000</catValu>
+  </catgry>
+</var>
+<var ID="V146" name="hr5" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="5"/>
+  <labl>total hours actually worked on 5th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">20.0</sumStat>
+  <sumStat type="mean">2.4278926098304594</sumStat>
+  <sumStat type="stdev">3.5841594684500855</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+  <catgry>
+    <catValu>13</catValu>
+  </catgry>
+  <catgry>
+    <catValu>14</catValu>
+  </catgry>
+  <catgry>
+    <catValu>15</catValu>
+  </catgry>
+  <catgry>
+    <catValu>16</catValu>
+  </catgry>
+  <catgry>
+    <catValu>18</catValu>
+  </catgry>
+  <catgry>
+    <catValu>20</catValu>
+  </catgry>
+</var>
+<var ID="V147" name="ahr5" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="6"/>
+  <labl>hours available for aditional worked on 5th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">8.0</sumStat>
+  <sumStat type="mean">0.027072157014331806</sumStat>
+  <sumStat type="stdev">0.2758578549602016</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+</var>
+<var ID="V148" name="das14" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Status Code for activity 1</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V149" name="ind14" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Industry Code (NIC) for activity 1</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V150" name="hr14" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="6"/>
+  <labl>hours actuallly worked for activity 1 on 4th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">20.0</sumStat>
+  <sumStat type="mean">2.5924271787183732</sumStat>
+  <sumStat type="stdev">3.605957024086765</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+  <catgry>
+    <catValu>13</catValu>
+  </catgry>
+  <catgry>
+    <catValu>14</catValu>
+  </catgry>
+  <catgry>
+    <catValu>15</catValu>
+  </catgry>
+  <catgry>
+    <catValu>16</catValu>
+  </catgry>
+  <catgry>
+    <catValu>20</catValu>
+  </catgry>
+</var>
+<var ID="V151" name="ern14" files="F2" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="7"/>
+  <labl>wage earning for activity 1 on 4th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">2500.0</sumStat>
+  <sumStat type="mean">19.924683580670607</sumStat>
+  <sumStat type="stdev">100.30427282090449</sumStat>
+</var>
+<var ID="V152" name="das24" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Status Code for activity 2</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V153" name="ind24" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Industry Code (NIC) for activity 2</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V154" name="hr24" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="6"/>
+  <labl>hours actuallly worked for activity 2 on 4th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">11.0</sumStat>
+  <sumStat type="mean">0.03881131848787342</sumStat>
+  <sumStat type="stdev">0.3822741515139925</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+</var>
+<var ID="V155" name="ern24" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="7"/>
+  <labl>wage earning for activity 2 on 4th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">1000.0</sumStat>
+  <sumStat type="mean">0.21049873153676454</sumStat>
+  <sumStat type="stdev">9.227247533462371</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>55</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>60</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>70</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>100</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>120</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>130</catValu>
+  </catgry>
+  <catgry>
+    <catValu>140</catValu>
+  </catgry>
+  <catgry>
+    <catValu>150</catValu>
+  </catgry>
+  <catgry>
+    <catValu>160</catValu>
+  </catgry>
+  <catgry>
+    <catValu>175</catValu>
+  </catgry>
+  <catgry>
+    <catValu>180</catValu>
+  </catgry>
+  <catgry>
+    <catValu>190</catValu>
+  </catgry>
+  <catgry>
+    <catValu>200</catValu>
+  </catgry>
+  <catgry>
+    <catValu>205</catValu>
+  </catgry>
+  <catgry>
+    <catValu>210</catValu>
+  </catgry>
+  <catgry>
+    <catValu>212</catValu>
+  </catgry>
+  <catgry>
+    <catValu>214</catValu>
+  </catgry>
+  <catgry>
+    <catValu>217</catValu>
+  </catgry>
+  <catgry>
+    <catValu>220</catValu>
+  </catgry>
+  <catgry>
+    <catValu>228</catValu>
+  </catgry>
+  <catgry>
+    <catValu>230</catValu>
+  </catgry>
+  <catgry>
+    <catValu>240</catValu>
+  </catgry>
+  <catgry>
+    <catValu>250</catValu>
+  </catgry>
+  <catgry>
+    <catValu>254</catValu>
+  </catgry>
+  <catgry>
+    <catValu>260</catValu>
+  </catgry>
+  <catgry>
+    <catValu>265</catValu>
+  </catgry>
+  <catgry>
+    <catValu>266</catValu>
+  </catgry>
+  <catgry>
+    <catValu>270</catValu>
+  </catgry>
+  <catgry>
+    <catValu>275</catValu>
+  </catgry>
+  <catgry>
+    <catValu>280</catValu>
+  </catgry>
+  <catgry>
+    <catValu>285</catValu>
+  </catgry>
+  <catgry>
+    <catValu>290</catValu>
+  </catgry>
+  <catgry>
+    <catValu>294</catValu>
+  </catgry>
+  <catgry>
+    <catValu>295</catValu>
+  </catgry>
+  <catgry>
+    <catValu>300</catValu>
+  </catgry>
+  <catgry>
+    <catValu>309</catValu>
+  </catgry>
+  <catgry>
+    <catValu>320</catValu>
+  </catgry>
+  <catgry>
+    <catValu>322</catValu>
+  </catgry>
+  <catgry>
+    <catValu>350</catValu>
+  </catgry>
+  <catgry>
+    <catValu>369</catValu>
+  </catgry>
+  <catgry>
+    <catValu>370</catValu>
+  </catgry>
+  <catgry>
+    <catValu>380</catValu>
+  </catgry>
+  <catgry>
+    <catValu>400</catValu>
+  </catgry>
+  <catgry>
+    <catValu>430</catValu>
+  </catgry>
+  <catgry>
+    <catValu>450</catValu>
+  </catgry>
+  <catgry>
+    <catValu>500</catValu>
+  </catgry>
+  <catgry>
+    <catValu>525</catValu>
+  </catgry>
+  <catgry>
+    <catValu>550</catValu>
+  </catgry>
+  <catgry>
+    <catValu>600</catValu>
+  </catgry>
+  <catgry>
+    <catValu>650</catValu>
+  </catgry>
+  <catgry>
+    <catValu>700</catValu>
+  </catgry>
+  <catgry>
+    <catValu>750</catValu>
+  </catgry>
+  <catgry>
+    <catValu>800</catValu>
+  </catgry>
+  <catgry>
+    <catValu>850</catValu>
+  </catgry>
+  <catgry>
+    <catValu>900</catValu>
+  </catgry>
+  <catgry>
+    <catValu>950</catValu>
+  </catgry>
+  <catgry>
+    <catValu>1000</catValu>
+  </catgry>
+</var>
+<var ID="V156" name="hr4" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="5"/>
+  <labl>total hours actually worked on 4th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">20.0</sumStat>
+  <sumStat type="mean">2.317361317878454</sumStat>
+  <sumStat type="stdev">3.5321626054589492</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+  <catgry>
+    <catValu>13</catValu>
+  </catgry>
+  <catgry>
+    <catValu>14</catValu>
+  </catgry>
+  <catgry>
+    <catValu>15</catValu>
+  </catgry>
+  <catgry>
+    <catValu>16</catValu>
+  </catgry>
+  <catgry>
+    <catValu>18</catValu>
+  </catgry>
+  <catgry>
+    <catValu>20</catValu>
+  </catgry>
+</var>
+<var ID="V157" name="ahr4" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="6"/>
+  <labl>hours available for aditional worked on 4th day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">8.0</sumStat>
+  <sumStat type="mean">0.026764835448019126</sumStat>
+  <sumStat type="stdev">0.2747478821707716</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+</var>
+<var ID="V158" name="das13" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Status Code for activity 1</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V159" name="ind13" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Industry Code (NIC) for activity 1</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V160" name="hr13" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="6"/>
+  <labl>hours actuallly worked for activity 1 on 3rd day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">20.0</sumStat>
+  <sumStat type="mean">2.5770297588265714</sumStat>
+  <sumStat type="stdev">3.5990890561519233</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+  <catgry>
+    <catValu>13</catValu>
+  </catgry>
+  <catgry>
+    <catValu>14</catValu>
+  </catgry>
+  <catgry>
+    <catValu>15</catValu>
+  </catgry>
+  <catgry>
+    <catValu>16</catValu>
+  </catgry>
+  <catgry>
+    <catValu>20</catValu>
+  </catgry>
+</var>
+<var ID="V161" name="ern13" files="F2" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="7"/>
+  <labl>wage earning for activity 1 on 3rd day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">2500.0</sumStat>
+  <sumStat type="mean">19.423449070809326</sumStat>
+  <sumStat type="stdev">99.43184722844472</sumStat>
+</var>
+<var ID="V162" name="das23" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Status Code for activity 2</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V163" name="ind23" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Industry Code (NIC) for activity 2</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V164" name="hr23" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="6"/>
+  <labl>hours actuallly worked for activity 2 on 3rd day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">12.0</sumStat>
+  <sumStat type="mean">0.036906447136337596</sumStat>
+  <sumStat type="stdev">0.370545022709658</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+</var>
+<var ID="V165" name="ern23" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="7"/>
+  <labl>wage earning for activity 2 on 3 rd day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">1000.0</sumStat>
+  <sumStat type="mean">0.20410592059785798</sumStat>
+  <sumStat type="stdev">9.19872527156033</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>60</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>100</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>120</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>130</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>140</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>150</catValu>
+  </catgry>
+  <catgry>
+    <catValu>160</catValu>
+  </catgry>
+  <catgry>
+    <catValu>175</catValu>
+  </catgry>
+  <catgry>
+    <catValu>180</catValu>
+  </catgry>
+  <catgry>
+    <catValu>190</catValu>
+  </catgry>
+  <catgry>
+    <catValu>200</catValu>
+  </catgry>
+  <catgry>
+    <catValu>205</catValu>
+  </catgry>
+  <catgry>
+    <catValu>208</catValu>
+  </catgry>
+  <catgry>
+    <catValu>210</catValu>
+  </catgry>
+  <catgry>
+    <catValu>212</catValu>
+  </catgry>
+  <catgry>
+    <catValu>214</catValu>
+  </catgry>
+  <catgry>
+    <catValu>217</catValu>
+  </catgry>
+  <catgry>
+    <catValu>220</catValu>
+  </catgry>
+  <catgry>
+    <catValu>228</catValu>
+  </catgry>
+  <catgry>
+    <catValu>230</catValu>
+  </catgry>
+  <catgry>
+    <catValu>240</catValu>
+  </catgry>
+  <catgry>
+    <catValu>250</catValu>
+  </catgry>
+  <catgry>
+    <catValu>254</catValu>
+  </catgry>
+  <catgry>
+    <catValu>260</catValu>
+  </catgry>
+  <catgry>
+    <catValu>265</catValu>
+  </catgry>
+  <catgry>
+    <catValu>266</catValu>
+  </catgry>
+  <catgry>
+    <catValu>270</catValu>
+  </catgry>
+  <catgry>
+    <catValu>275</catValu>
+  </catgry>
+  <catgry>
+    <catValu>280</catValu>
+  </catgry>
+  <catgry>
+    <catValu>290</catValu>
+  </catgry>
+  <catgry>
+    <catValu>294</catValu>
+  </catgry>
+  <catgry>
+    <catValu>295</catValu>
+  </catgry>
+  <catgry>
+    <catValu>300</catValu>
+  </catgry>
+  <catgry>
+    <catValu>309</catValu>
+  </catgry>
+  <catgry>
+    <catValu>320</catValu>
+  </catgry>
+  <catgry>
+    <catValu>322</catValu>
+  </catgry>
+  <catgry>
+    <catValu>350</catValu>
+  </catgry>
+  <catgry>
+    <catValu>369</catValu>
+  </catgry>
+  <catgry>
+    <catValu>370</catValu>
+  </catgry>
+  <catgry>
+    <catValu>380</catValu>
+  </catgry>
+  <catgry>
+    <catValu>400</catValu>
+  </catgry>
+  <catgry>
+    <catValu>450</catValu>
+  </catgry>
+  <catgry>
+    <catValu>500</catValu>
+  </catgry>
+  <catgry>
+    <catValu>525</catValu>
+  </catgry>
+  <catgry>
+    <catValu>530</catValu>
+  </catgry>
+  <catgry>
+    <catValu>550</catValu>
+  </catgry>
+  <catgry>
+    <catValu>560</catValu>
+  </catgry>
+  <catgry>
+    <catValu>600</catValu>
+  </catgry>
+  <catgry>
+    <catValu>650</catValu>
+  </catgry>
+  <catgry>
+    <catValu>700</catValu>
+  </catgry>
+  <catgry>
+    <catValu>750</catValu>
+  </catgry>
+  <catgry>
+    <catValu>800</catValu>
+  </catgry>
+  <catgry>
+    <catValu>850</catValu>
+  </catgry>
+  <catgry>
+    <catValu>900</catValu>
+  </catgry>
+  <catgry>
+    <catValu>1000</catValu>
+  </catgry>
+</var>
+<var ID="V166" name="hr3" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="5"/>
+  <labl>total hours actually worked on 3rd day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V167" name="ahr3" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="6"/>
+  <labl>hours available for aditional worked on 3rd day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">8.0</sumStat>
+  <sumStat type="mean">0.026466219875086405</sumStat>
+  <sumStat type="stdev">0.273406229831088</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+</var>
+<var ID="V168" name="das12" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Status Code for activity 1</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V169" name="ind12" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Industry Code (NIC) for activity 1</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V170" name="hr12" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="6"/>
+  <labl>hours actuallly worked for activity 1 on 2nd day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">20.0</sumStat>
+  <sumStat type="mean">2.5801848108274696</sumStat>
+  <sumStat type="stdev">3.599255748418698</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+  <catgry>
+    <catValu>13</catValu>
+  </catgry>
+  <catgry>
+    <catValu>14</catValu>
+  </catgry>
+  <catgry>
+    <catValu>15</catValu>
+  </catgry>
+  <catgry>
+    <catValu>16</catValu>
+  </catgry>
+  <catgry>
+    <catValu>20</catValu>
+  </catgry>
+</var>
+<var ID="V171" name="ern12" files="F2" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="7"/>
+  <labl>wage earning for activity 1 on 2nd day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">3000.0</sumStat>
+  <sumStat type="mean">19.776958543800724</sumStat>
+  <sumStat type="stdev">100.34857175366821</sumStat>
+</var>
+<var ID="V172" name="das22" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Status Code for activity 2</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V173" name="ind22" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Industry Code (NIC) for activity 2</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V174" name="hr22" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="6"/>
+  <labl>hours actuallly worked for activity 2 on 2nd day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">12.0</sumStat>
+  <sumStat type="mean">0.03633272217259806</sumStat>
+  <sumStat type="stdev">0.36579114428982346</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+</var>
+<var ID="V175" name="ern22" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="7"/>
+  <labl>wage earning for activity 2 on 2nd day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">1500.0</sumStat>
+  <sumStat type="mean">0.18259341095597031</sumStat>
+  <sumStat type="stdev">8.66819705893281</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>60</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>70</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>100</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>120</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>130</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>150</catValu>
+  </catgry>
+  <catgry>
+    <catValu>160</catValu>
+  </catgry>
+  <catgry>
+    <catValu>170</catValu>
+  </catgry>
+  <catgry>
+    <catValu>175</catValu>
+  </catgry>
+  <catgry>
+    <catValu>180</catValu>
+  </catgry>
+  <catgry>
+    <catValu>200</catValu>
+  </catgry>
+  <catgry>
+    <catValu>208</catValu>
+  </catgry>
+  <catgry>
+    <catValu>210</catValu>
+  </catgry>
+  <catgry>
+    <catValu>212</catValu>
+  </catgry>
+  <catgry>
+    <catValu>214</catValu>
+  </catgry>
+  <catgry>
+    <catValu>217</catValu>
+  </catgry>
+  <catgry>
+    <catValu>220</catValu>
+  </catgry>
+  <catgry>
+    <catValu>221</catValu>
+  </catgry>
+  <catgry>
+    <catValu>225</catValu>
+  </catgry>
+  <catgry>
+    <catValu>228</catValu>
+  </catgry>
+  <catgry>
+    <catValu>230</catValu>
+  </catgry>
+  <catgry>
+    <catValu>240</catValu>
+  </catgry>
+  <catgry>
+    <catValu>250</catValu>
+  </catgry>
+  <catgry>
+    <catValu>254</catValu>
+  </catgry>
+  <catgry>
+    <catValu>260</catValu>
+  </catgry>
+  <catgry>
+    <catValu>265</catValu>
+  </catgry>
+  <catgry>
+    <catValu>266</catValu>
+  </catgry>
+  <catgry>
+    <catValu>270</catValu>
+  </catgry>
+  <catgry>
+    <catValu>280</catValu>
+  </catgry>
+  <catgry>
+    <catValu>290</catValu>
+  </catgry>
+  <catgry>
+    <catValu>294</catValu>
+  </catgry>
+  <catgry>
+    <catValu>295</catValu>
+  </catgry>
+  <catgry>
+    <catValu>300</catValu>
+  </catgry>
+  <catgry>
+    <catValu>309</catValu>
+  </catgry>
+  <catgry>
+    <catValu>320</catValu>
+  </catgry>
+  <catgry>
+    <catValu>322</catValu>
+  </catgry>
+  <catgry>
+    <catValu>330</catValu>
+  </catgry>
+  <catgry>
+    <catValu>350</catValu>
+  </catgry>
+  <catgry>
+    <catValu>370</catValu>
+  </catgry>
+  <catgry>
+    <catValu>380</catValu>
+  </catgry>
+  <catgry>
+    <catValu>400</catValu>
+  </catgry>
+  <catgry>
+    <catValu>450</catValu>
+  </catgry>
+  <catgry>
+    <catValu>500</catValu>
+  </catgry>
+  <catgry>
+    <catValu>525</catValu>
+  </catgry>
+  <catgry>
+    <catValu>550</catValu>
+  </catgry>
+  <catgry>
+    <catValu>600</catValu>
+  </catgry>
+  <catgry>
+    <catValu>650</catValu>
+  </catgry>
+  <catgry>
+    <catValu>700</catValu>
+  </catgry>
+  <catgry>
+    <catValu>750</catValu>
+  </catgry>
+  <catgry>
+    <catValu>800</catValu>
+  </catgry>
+  <catgry>
+    <catValu>1000</catValu>
+  </catgry>
+  <catgry>
+    <catValu>1500</catValu>
+  </catgry>
+</var>
+<var ID="V176" name="hr2" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="5"/>
+  <labl>total hours actually worked on 2nd day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">20.0</sumStat>
+  <sumStat type="mean">2.3579399530224596</sumStat>
+  <sumStat type="stdev">3.5503627481831206</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+  <catgry>
+    <catValu>13</catValu>
+  </catgry>
+  <catgry>
+    <catValu>14</catValu>
+  </catgry>
+  <catgry>
+    <catValu>15</catValu>
+  </catgry>
+  <catgry>
+    <catValu>16</catValu>
+  </catgry>
+  <catgry>
+    <catValu>18</catValu>
+  </catgry>
+  <catgry>
+    <catValu>20</catValu>
+  </catgry>
+</var>
+<var ID="V177" name="ahr2" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="6"/>
+  <labl>hours available for aditional worked on 2nd day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">8.0</sumStat>
+  <sumStat type="mean">0.025984778441174472</sumStat>
+  <sumStat type="stdev">0.27001626138157325</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+</var>
+<var ID="V178" name="das11" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Status Code for activity 1</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V179" name="ind11" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Industry Code (NIC) for activity 1</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V180" name="hr11" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="6"/>
+  <labl>hours actuallly worked for activity 1 on 1st day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">20.0</sumStat>
+  <sumStat type="mean">2.5930731634271664</sumStat>
+  <sumStat type="stdev">3.603169118716219</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+  <catgry>
+    <catValu>13</catValu>
+  </catgry>
+  <catgry>
+    <catValu>14</catValu>
+  </catgry>
+  <catgry>
+    <catValu>15</catValu>
+  </catgry>
+  <catgry>
+    <catValu>16</catValu>
+  </catgry>
+  <catgry>
+    <catValu>20</catValu>
+  </catgry>
+</var>
+<var ID="V181" name="ern11" files="F2" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="7"/>
+  <labl>wage earning for activity 1 on 1st day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">3000.0</sumStat>
+  <sumStat type="mean">20.611917286098095</sumStat>
+  <sumStat type="stdev">102.51152628855355</sumStat>
+</var>
+<var ID="V182" name="das21" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Status Code for activity 2</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V183" name="ind21" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="7"/>
+  <labl>Industry Code (NIC) for activity 2</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V184" name="hr21" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="6"/>
+  <labl>hours actuallly worked for activity 2 on 1st day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">12.0</sumStat>
+  <sumStat type="mean">0.03496501061260593</sumStat>
+  <sumStat type="stdev">0.35450336324547915</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+</var>
+<var ID="V185" name="ern21" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="7"/>
+  <labl>wage earning for activity 2 on 1st day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">1500.0</sumStat>
+  <sumStat type="mean">0.14830137363163548</sumStat>
+  <sumStat type="stdev">7.851495665390306</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>60</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>70</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>100</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>120</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>130</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>150</catValu>
+  </catgry>
+  <catgry>
+    <catValu>160</catValu>
+  </catgry>
+  <catgry>
+    <catValu>175</catValu>
+  </catgry>
+  <catgry>
+    <catValu>180</catValu>
+  </catgry>
+  <catgry>
+    <catValu>200</catValu>
+  </catgry>
+  <catgry>
+    <catValu>205</catValu>
+  </catgry>
+  <catgry>
+    <catValu>208</catValu>
+  </catgry>
+  <catgry>
+    <catValu>210</catValu>
+  </catgry>
+  <catgry>
+    <catValu>214</catValu>
+  </catgry>
+  <catgry>
+    <catValu>217</catValu>
+  </catgry>
+  <catgry>
+    <catValu>220</catValu>
+  </catgry>
+  <catgry>
+    <catValu>225</catValu>
+  </catgry>
+  <catgry>
+    <catValu>230</catValu>
+  </catgry>
+  <catgry>
+    <catValu>240</catValu>
+  </catgry>
+  <catgry>
+    <catValu>250</catValu>
+  </catgry>
+  <catgry>
+    <catValu>260</catValu>
+  </catgry>
+  <catgry>
+    <catValu>265</catValu>
+  </catgry>
+  <catgry>
+    <catValu>266</catValu>
+  </catgry>
+  <catgry>
+    <catValu>270</catValu>
+  </catgry>
+  <catgry>
+    <catValu>280</catValu>
+  </catgry>
+  <catgry>
+    <catValu>290</catValu>
+  </catgry>
+  <catgry>
+    <catValu>294</catValu>
+  </catgry>
+  <catgry>
+    <catValu>295</catValu>
+  </catgry>
+  <catgry>
+    <catValu>300</catValu>
+  </catgry>
+  <catgry>
+    <catValu>309</catValu>
+  </catgry>
+  <catgry>
+    <catValu>315</catValu>
+  </catgry>
+  <catgry>
+    <catValu>320</catValu>
+  </catgry>
+  <catgry>
+    <catValu>322</catValu>
+  </catgry>
+  <catgry>
+    <catValu>350</catValu>
+  </catgry>
+  <catgry>
+    <catValu>370</catValu>
+  </catgry>
+  <catgry>
+    <catValu>380</catValu>
+  </catgry>
+  <catgry>
+    <catValu>400</catValu>
+  </catgry>
+  <catgry>
+    <catValu>450</catValu>
+  </catgry>
+  <catgry>
+    <catValu>500</catValu>
+  </catgry>
+  <catgry>
+    <catValu>525</catValu>
+  </catgry>
+  <catgry>
+    <catValu>530</catValu>
+  </catgry>
+  <catgry>
+    <catValu>550</catValu>
+  </catgry>
+  <catgry>
+    <catValu>600</catValu>
+  </catgry>
+  <catgry>
+    <catValu>650</catValu>
+  </catgry>
+  <catgry>
+    <catValu>700</catValu>
+  </catgry>
+  <catgry>
+    <catValu>750</catValu>
+  </catgry>
+  <catgry>
+    <catValu>800</catValu>
+  </catgry>
+  <catgry>
+    <catValu>900</catValu>
+  </catgry>
+  <catgry>
+    <catValu>1000</catValu>
+  </catgry>
+  <catgry>
+    <catValu>1500</catValu>
+  </catgry>
+</var>
+<var ID="V186" name="hr1" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="5"/>
+  <labl>total hours actually worked on 1st day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">20.0</sumStat>
+  <sumStat type="mean">2.4380934222737616</sumStat>
+  <sumStat type="stdev">3.5847215293402113</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+  <catgry>
+    <catValu>13</catValu>
+  </catgry>
+  <catgry>
+    <catValu>14</catValu>
+  </catgry>
+  <catgry>
+    <catValu>15</catValu>
+  </catgry>
+  <catgry>
+    <catValu>16</catValu>
+  </catgry>
+  <catgry>
+    <catValu>18</catValu>
+  </catgry>
+  <catgry>
+    <catValu>20</catValu>
+  </catgry>
+</var>
+<var ID="V187" name="ahr1" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="6"/>
+  <labl>hours available for aditional worked on 1st day</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">8.0</sumStat>
+  <sumStat type="mean">0.026139745123337808</sumStat>
+  <sumStat type="stdev">0.2706775865846089</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+</var>
+<var ID="V188" name="tothrs_wrk" files="F2" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="12"/>
+  <labl>total hours actually worked during the week</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">128.0</sumStat>
+  <sumStat type="mean">16.974093575499246</sumStat>
+  <sumStat type="stdev">23.06728249856551</sumStat>
+</var>
+<var ID="V189" name="totadl_wrk" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="12"/>
+  <labl>total hours available for additional work</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">56.0</sumStat>
+  <sumStat type="mean">0.1870691621526091</sumStat>
+  <sumStat type="stdev">1.6970733734708747</sumStat>
+  <catgry>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+  <catgry>
+    <catValu>13</catValu>
+  </catgry>
+  <catgry>
+    <catValu>14</catValu>
+  </catgry>
+  <catgry>
+    <catValu>15</catValu>
+  </catgry>
+  <catgry>
+    <catValu>16</catValu>
+  </catgry>
+  <catgry>
+    <catValu>17</catValu>
+  </catgry>
+  <catgry>
+    <catValu>18</catValu>
+  </catgry>
+  <catgry>
+    <catValu>19</catValu>
+  </catgry>
+  <catgry>
+    <catValu>20</catValu>
+  </catgry>
+  <catgry>
+    <catValu>21</catValu>
+  </catgry>
+  <catgry>
+    <catValu>22</catValu>
+  </catgry>
+  <catgry>
+    <catValu>23</catValu>
+  </catgry>
+  <catgry>
+    <catValu>24</catValu>
+  </catgry>
+  <catgry>
+    <catValu>25</catValu>
+  </catgry>
+  <catgry>
+    <catValu>26</catValu>
+  </catgry>
+  <catgry>
+    <catValu>27</catValu>
+  </catgry>
+  <catgry>
+    <catValu>28</catValu>
+  </catgry>
+  <catgry>
+    <catValu>29</catValu>
+  </catgry>
+  <catgry>
+    <catValu>30</catValu>
+  </catgry>
+  <catgry>
+    <catValu>31</catValu>
+  </catgry>
+  <catgry>
+    <catValu>32</catValu>
+  </catgry>
+  <catgry>
+    <catValu>33</catValu>
+  </catgry>
+  <catgry>
+    <catValu>34</catValu>
+  </catgry>
+  <catgry>
+    <catValu>35</catValu>
+  </catgry>
+  <catgry>
+    <catValu>56</catValu>
+  </catgry>
+</var>
+<var ID="V190" name="acws" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="6"/>
+  <labl>Current Weekly Status (CWS)</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V191" name="aind_cws" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="10"/>
+  <labl>Industry Code (CWS)</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V192" name="ocu_cws" files="F2" intrvl="discrete">
+  <varFormat type="character"/>
+  <location width="9"/>
+  <labl>Occupation Code (CWS)</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">None</sumStat>
+  <sumStat type="max">None</sumStat>
+  <sumStat type="mean">None</sumStat>
+  <sumStat type="stdev">None</sumStat>
+</var>
+<var ID="V193" name="ern_reg" files="F2" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="10"/>
+  <labl>Earnings For Regular Salaried/Wage Activity</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">0.0</sumStat>
+  <sumStat type="max">500000.0</sumStat>
+  <sumStat type="mean">2489.037827541236</sumStat>
+  <sumStat type="stdev">10131.348749160165</sumStat>
+</var>
+<var ID="V194" name="ern_self" files="F2" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="10"/>
+  <labl>Earnings For Self Employed</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">-30000.0</sumStat>
+  <sumStat type="max">710000.0</sumStat>
+  <sumStat type="mean">2623.519181915214</sumStat>
+  <sumStat type="stdev">8762.111260326532</sumStat>
+</var>
+<var ID="V195" name="nsc" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="5"/>
+  <labl>Ns count (# of FSUs surveyed) for sector x stratum x group x substratum</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">10.0</sumStat>
+  <sumStat type="max">12.0</sumStat>
+  <sumStat type="mean">11.9971496577674</sumStat>
+  <sumStat type="stdev">0.061203783835460275</sumStat>
+  <catgry>
+    <catValu>10</catValu>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+    <catStat type="min"/>
+  </catgry>
+</var>
+<var ID="V196" name="mult" files="F2" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="12"/>
+  <labl>Multiplier</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">307.0</sumStat>
+  <sumStat type="max">10739563.0</sumStat>
+  <sumStat type="mean">103886.53390026762</sumStat>
+  <sumStat type="stdev">160235.16611660487</sumStat>
+</var>
+<var ID="V197" name="totalsd" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="9"/>
+  <labl>Total Sub-Division</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">1.0</sumStat>
+  <sumStat type="max">10.0</sumStat>
+  <sumStat type="mean">1.0203215297475088</sumStat>
+  <sumStat type="stdev">0.18151222974066522</sumStat>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+</var>
+<var ID="V198" name="zst" files="F2" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="12"/>
+  <labl>Stratum size</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">14.0</sumStat>
+  <sumStat type="max">42999.0</sumStat>
+  <sumStat type="mean">1024.5119202461358</sumStat>
+  <sumStat type="stdev">942.9357233542902</sumStat>
+</var>
+<var ID="V199" name="caph" files="F2" intrvl="contin">
+  <varFormat type="numeric"/>
+  <location width="6"/>
+  <labl>Number of listed households</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">1.0</sumStat>
+  <sumStat type="max">1085.0</sumStat>
+  <sumStat type="mean">43.63387118960435</sumStat>
+  <sumStat type="stdev">32.99969510732861</sumStat>
+</var>
+<var ID="V200" name="smallh" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="8"/>
+  <labl>Number of selected households</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">1.0</sumStat>
+  <sumStat type="max">12.0</sumStat>
+  <sumStat type="mean">4.216098426478757</sumStat>
+  <sumStat type="stdev">1.4609884458763998</sumStat>
+  <catgry>
+    <catValu>1</catValu>
+    <catStat type="vald"/>
+  </catgry>
+  <catgry>
+    <catValu>2</catValu>
+    <catStat type="invd"/>
+  </catgry>
+  <catgry>
+    <catValu>3</catValu>
+    <catStat type="min"/>
+  </catgry>
+  <catgry>
+    <catValu>4</catValu>
+    <catStat type="max"/>
+  </catgry>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="mean"/>
+  </catgry>
+  <catgry>
+    <catValu>6</catValu>
+    <catStat type="stdev"/>
+  </catgry>
+  <catgry>
+    <catValu>7</catValu>
+  </catgry>
+  <catgry>
+    <catValu>8</catValu>
+  </catgry>
+  <catgry>
+    <catValu>9</catValu>
+  </catgry>
+  <catgry>
+    <catValu>10</catValu>
+  </catgry>
+  <catgry>
+    <catValu>11</catValu>
+  </catgry>
+  <catgry>
+    <catValu>12</catValu>
+  </catgry>
+</var>
+<var ID="V201" name="panel" files="F2" intrvl="discrete">
+  <varFormat type="numeric"/>
+  <location width="7"/>
+  <labl>Panel code</labl>
+  <sumStat type="vald">1148634</sumStat>
+  <sumStat type="invd"/>
+  <sumStat type="min">5.0</sumStat>
+  <sumStat type="max">5.0</sumStat>
+  <sumStat type="mean">5.0</sumStat>
+  <sumStat type="stdev">0.0</sumStat>
+  <catgry>
+    <catValu>5</catValu>
+    <catStat type="vald"/>
+  </catgry>
+</var>
+</dataDscr></codeBook>

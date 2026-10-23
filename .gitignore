@@ -1,0 +1,8 @@
+data/raw/
+data/processed/
+*.dta
+*.sav
+*.rar
+.venv/
+.idea/
+__pycache__/
