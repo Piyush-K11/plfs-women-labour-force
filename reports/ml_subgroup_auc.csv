@@ -1,0 +1,19 @@
+group,n,AUC_logit,AUC_boosting
+sector=Rural,152408,0.712,0.739
+sector=Urban,123642,0.694,0.731
+edu6=Below secondary,95463,0.734,0.753
+edu6=Diploma/certificate,2164,0.625,0.694
+edu6=Graduate,32741,0.69,0.743
+edu6=Higher secondary,29416,0.717,0.744
+edu6=Not literate,67832,0.732,0.757
+edu6=Postgraduate+,14132,0.661,0.712
+edu6=Secondary,34302,0.736,0.759
+social_grp=General/Other,71788,0.695,0.738
+social_grp=OBC,126892,0.73,0.755
+social_grp=SC,47569,0.704,0.724
+social_grp=ST,29801,0.711,0.747
+religion=Christian,10067,0.686,0.705
+religion=Hindu,221098,0.735,0.761
+religion=Muslim,36024,0.68,0.72
+religion=Other,3667,0.74,0.762
+religion=Sikh,5194,0.671,0.689

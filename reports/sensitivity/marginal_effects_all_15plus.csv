@@ -1,0 +1,24 @@
+variable,level,vs_reference,AME_pct_points
+edu6,Below secondary,Not literate,-7.0
+edu6,Secondary,Not literate,-15.69
+edu6,Higher secondary,Not literate,-15.1
+edu6,Diploma/certificate,Not literate,-10.57
+edu6,Graduate,Not literate,-6.0
+edu6,Postgraduate+,Not literate,0.83
+marital,Never married,Married,1.52
+marital,Widowed,Married,-1.1
+marital,Divorced/separated,Married,17.79
+sector,Urban,Rural,-17.93
+social_grp,OBC,General/Other,5.95
+social_grp,SC,General/Other,7.08
+social_grp,ST,General/Other,18.09
+religion,Muslim,Hindu,-9.3
+religion,Christian,Hindu,-0.07
+religion,Sikh,Hindu,0.99
+religion,Other,Hindu,-2.11
+mpce_q,2,1,2.51
+mpce_q,3,1,3.44
+mpce_q,4,1,3.34
+mpce_q,5,1,1.54
+hh_size_c,+1 person,,-0.96
+tech_edu,yes vs no,,15.65

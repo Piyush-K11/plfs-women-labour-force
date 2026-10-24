@@ -1,0 +1,26 @@
+,odds_ratio,ci_low,ci_high,p_value
+"C(edu6, Treatment('Not literate'))[T.Below secondary]",0.68,0.65,0.711,0.0
+"C(edu6, Treatment('Not literate'))[T.Diploma/certificate]",0.42,0.352,0.501,0.0
+"C(edu6, Treatment('Not literate'))[T.Graduate]",0.509,0.477,0.544,0.0
+"C(edu6, Treatment('Not literate'))[T.Higher secondary]",0.468,0.44,0.498,0.0
+"C(edu6, Treatment('Not literate'))[T.Postgraduate+]",0.814,0.749,0.884,0.0
+"C(edu6, Treatment('Not literate'))[T.Secondary]",0.507,0.479,0.536,0.0
+"C(marital, Treatment('Married'))[T.Divorced/separated]",2.878,2.483,3.337,0.0
+"C(marital, Treatment('Married'))[T.Never married]",2.76,2.526,3.017,0.0
+"C(marital, Treatment('Married'))[T.Widowed]",1.678,1.577,1.786,0.0
+"C(sector, Treatment('Rural'))[T.Urban]",0.339,0.325,0.354,0.0
+"C(social_grp, Treatment('General/Other'))[T.OBC]",1.369,1.304,1.436,0.0
+"C(social_grp, Treatment('General/Other'))[T.SC]",1.404,1.319,1.494,0.0
+"C(social_grp, Treatment('General/Other'))[T.ST]",2.608,2.391,2.846,0.0
+"C(religion, Treatment('Hindu'))[T.Christian]",1.019,0.897,1.158,0.774
+"C(religion, Treatment('Hindu'))[T.Muslim]",0.515,0.481,0.552,0.0
+"C(religion, Treatment('Hindu'))[T.Other]",0.952,0.822,1.103,0.515
+"C(religion, Treatment('Hindu'))[T.Sikh]",1.002,0.847,1.185,0.982
+"C(mpce_q, Treatment(1))[T.2]",1.156,1.086,1.231,0.0
+"C(mpce_q, Treatment(1))[T.3]",1.211,1.13,1.299,0.0
+"C(mpce_q, Treatment(1))[T.4]",1.169,1.087,1.257,0.0
+"C(mpce_q, Treatment(1))[T.5]",1.116,1.031,1.208,0.006
+age,1.341,1.321,1.362,0.0
+I(age ** 2),0.996,0.996,0.997,0.0
+hh_size_c,0.969,0.959,0.979,0.0
+tech_edu,2.25,2.041,2.481,0.0

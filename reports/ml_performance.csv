@@ -1,0 +1,4 @@
+,Baseline (mean),Logistic,Gradient boosting
+AUC,0.5,0.737,0.763
+AvgPrecision,0.516,0.735,0.768
+Brier,0.25,0.208,0.198

@@ -1,0 +1,11 @@
+feature,AUC_drop
+sector,0.0792
+state,0.0762
+age,0.0322
+marital,0.0286
+edu6,0.0211
+social_grp,0.0189
+religion,0.0153
+mpce_q,0.0054
+tech_edu,0.0047
+hh_size_c,0.0027
