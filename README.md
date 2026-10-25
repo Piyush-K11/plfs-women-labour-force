@@ -97,6 +97,17 @@ reports/         result tables, figures, sensitivity runs
 src/             analysis scripts
 ```
 
+## Related work
+
+- **Ravi, S. and Kapoor, M. (2024).** *Female Labour Force Participation Rate: An Observational Analysis of the Periodic Labour Force Survey (PLFS) from 2017-18 to 2022-23.* EAC-PM Working Paper EAC-PM/WP/34/2024, December 2024. [PDF](https://eacpm.gov.in/wp-content/uploads/2024/12/EACPM-WP-Female-LFPR-India.pdf). A descriptive analysis using generalised additive models of how participation varies by state, sector, age, marital status and the presence of children. It reports participation peaking at ages 30-40, lower participation among married women (especially in urban areas), and a persistent rural-urban gap, and it names education, social group and economic sector as topics for future research.
+- **UNFPA India, Analytical Paper Series #10 (December 2025).** *Gendered Pattern of Labour Force Participation in India: Trends, Socio-economic Differentials, and Determinants Using PLFS 2023-24.* [PDF](https://india.unfpa.org/sites/default/files/pub-pdf/2date26-date3/Analytical%20Paper%20%2310%20-%20Labour%20Force%20Participation%20in%20India%20-%20Final_0.pdf). Descriptive tables, a logistic regression for ages 20-29, a classification tree and a Fairlie decomposition of the gender gap. It reports a U-shaped relationship between education and women's participation, higher participation among rural and Scheduled Tribe women, and an increase in measured participation that is concentrated in informal, self-employed and unpaid family work.
+
+**How this project relates to them**
+
+- *Consistent:* higher participation in rural than urban areas, highest among ST women, lower odds in larger households, and a U-shaped pattern in education (a trough around secondary and higher-secondary levels in both this project and the UNFPA paper). The samples and reference groups differ (UNFPA: ages 20-29, PLFS 2023-24; this project: ages 25-59, PLFS 2025), so compare the shape of the patterns, not the magnitudes.
+- *Extends:* it uses the 2025 microdata under the revised sample design, covers education and social group (which the EAC-PM paper leaves for future work), adds state fixed effects, shows the type of work behind the education pattern, and compares a regression with a machine-learning model under cross-validation grouped by sampling unit.
+- *Not comparable:* levels and trends against earlier rounds, because the PLFS sample design changed in January 2025.
+
 ## Data access agreement and citation
 
 This analysis uses public-use data obtained under the MoSPI Microdata Portal's data access agreement: non-commercial use, no attempt to identify individuals, and citation of the source. MoSPI bears no responsibility for the use of the data or for any interpretation based on it. Any published write-up based on this analysis should be sent to the address given in the agreement.
